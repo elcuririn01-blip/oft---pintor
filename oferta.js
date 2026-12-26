@@ -1,5 +1,5 @@
 // Cole em checkout o link HTTPS da oferta de pintura. Os três botões de compra usam este campo.
-window.OFERTA = { checkout: "", pixelId: "", preco: "29,90", precoDe: "" };
+window.OFERTA = { checkout: "https://pay.wiapy.com/X8LW8khBwv1", pixelId: "", preco: "29,90", precoDe: "" };
 if (window.OFERTA.pixelId) {
   window.pixelId = window.OFERTA.pixelId;
   for (const src of ["utms/latest", "pixel/pixel"]) {
