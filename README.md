@@ -14,7 +14,7 @@ O quiz retoma o progresso salvo. Para recomeçar depois de concluir, use o botã
 
 ## Antes de anunciar
 
-1. Edite **oferta.js**. Preencha checkout com o link HTTPS do produto de pintura e pixelId com o ID do pixel da UTMify da campanha. Com o campo checkout vazio, os botões de compra exibem um aviso sem abrir outra página. Sem pixel, nenhum script da UTMify é carregado. As UTMs e os identificadores de clique seguem no link do checkout.
+1. Confira o checkout em **oferta.js** e o pixelId da UTMify em **index.html**. A UTMify registra o InitiateCheckout. O quiz registra apenas eventos personalizados.
 2. Confira o preço de R$ 29,90, pagamento único e garantia de sete dias com a oferta na plataforma. Configure a entrega do link /app/ no produto após a compra. A instalação é obrigatória e o projeto não valida a compra nem tem login. Qualquer pessoa com o endereço do app pode instalá-lo.
 3. Publique os arquivos do ZIP na raiz de um site estático com HTTPS. Preserve a pasta app e os caminhos relativos. O servidor deve entregar arquivos .webmanifest como application/manifest+json e .js como JavaScript. Ao alterar arquivos do aplicativo, aumente a versão em app/sw.js.
 4. Confira o pagamento e os eventos da campanha antes de ativar os anúncios. Os eventos QuizStep, QuizStart, QuizAnswer, QuizNext, QuizBack, QuizComplete, QuizRestart, QuizFAQ, QuizOfferClick e QuizCheckoutClick vão ao dataLayer. O quiz não registra uma compra por clique. A confirmação da compra depende da plataforma de pagamento.
