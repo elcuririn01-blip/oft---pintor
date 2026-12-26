@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Orçamentos · Pintor no Preço Certo</title>
+<meta name="theme-color" content="#132433">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Pintor">
+<meta name="robots" content="noindex,nofollow">
+<script>
+// Abre o endereço dentro do escopo de instalação mesmo em links sem a barra.
+if (location.pathname.endsWith('/app')) location.replace(location.pathname + '/' + location.search + location.hash);
+</script>
+<link rel="manifest" href="../app/manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="../app/icons/apple-touch-icon.png">
+<link rel="icon" href="../app/icone.svg">
+<link rel="stylesheet" href="../app/vendor/ph-bold.css">
+<link rel="stylesheet" href="../app/oficina-app.css?v=4">
+<link rel="stylesheet" href="../app/instalar.css">
+<script defer src="../app/instalar.js"></script>
+<script defer src="../app/vendor/pdf.js"></script>
+
+<script defer src="../app/servicos.js"></script>
+<script defer src="pintura.js"></script>
+<script defer src="../app/propostas.js?v=8"></script>
+</head>
+<body class="locked">
+<header><div class="bar"><a href="#inicio" class="brand"><img src="../app/simbolo.svg?v=4" alt="" width="42" height="42"><span>Pintor<small>no <b>Preço</b> Certo</small></span></a><nav aria-label="Menu do aplicativo"></nav>
+<div class="app-actions">
+<a href="#perfil" id="shop" aria-label="Configurar minha empresa"></a>
+</div></div></header>
+<p id="offline" role="status" hidden>Sem internet. Você pode digitar orçamentos e gerar PDFs.</p>
+<main id="view"><noscript>Ative o JavaScript para montar seus orçamentos.</noscript></main>
+<div id="toast" role="status"></div>
+<dialog id="dialog"></dialog>
+<dialog id="install-guide" closedby="none" aria-labelledby="guide-title">
+  <div class="guide-head">
+    <img src="../app/icons/apple-touch-icon.png" width="48" height="48" alt="">
+    <h2 id="guide-title">Instalar o app</h2>
+  </div>
+  <p id="required">Instalação obrigatória. Depois de instalar, abra Pintor pelo ícone.</p>
+  <button type="button" id="install-app" hidden>Instalar app</button>
+  <div id="guide-content"></div>
+  <button type="button" class="secondary" id="copy-app"><i class="ph-bold ph-copy" aria-hidden="true"></i><span aria-live="polite">Copiar link do app</span></button>
+  <input type="text" readonly hidden id="install-address" aria-label="Endereço do aplicativo">
+</dialog>
+</body></html>
+

@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "name": "Pintor no Preço Certo",
+  "short_name": "Pintor",
+  "description": "Monte orçamentos de pintura residencial e comercial e gere propostas em PDF.",
+  "lang": "pt-BR",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#132433",
+  "prefer_related_applications": false,
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

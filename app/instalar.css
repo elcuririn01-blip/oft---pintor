@@ -1,0 +1,50 @@
+header{padding-top:env(safe-area-inset-top)}
+.app-actions,#install-app,.guide-head{display:flex;align-items:center;gap:10px}
+#install-app{min-height:44px;border-radius:12px;font-size:.925rem;font-weight:800;gap:7px;padding:0 14px;background:#d1f7e9;color:#0e473d;white-space:nowrap}
+#install-app i{font-size:1.15rem}
+#install-app:active{background:#9ee2c9}
+#offline{text-align:center;padding:8px 16px;color:#61400b;background:#fff0c8;font-size:.9rem}
+#install-guide{padding:22px;max-height:88vh;max-height:88dvh;overscroll-behavior:contain;gap:18px}
+#install-guide::backdrop{background:rgb(9 29 44 / .63)}
+.guide-head img{border-radius:12px}
+.guide-head h2{flex:1;font-size:1.3rem}
+#guide-content ol{list-style:none;display:grid;gap:18px;margin:0;padding:3px 0 18px}
+#guide-content li{display:flex;align-items:flex-start;gap:12px;line-height:1.5}
+#guide-content li i{color:#086350;background:#e4f5ee;padding:9px;border-radius:11px;font-size:1.24rem}
+#guide-content p{padding-top:14px;border-top:1px solid var(--line);font-size:.9rem;color:var(--text)}
+body:has(#install-guide[open]){overflow:hidden}
+@media(min-width:921px) and (max-width:1050px){
+ .bar nav{gap:3px}
+ .bar nav a{padding-inline:9px;gap:6px}
+ .bar .brand,.app-actions{flex-shrink:0}
+}
+@media(max-width:560px){
+ .app-actions{gap:8px}
+ #install-app{padding:0 10px;font-size:.87rem;gap:5px;min-height:42px}
+ #install-guide{padding:18px}
+ .guide-head h2{font-size:1.15rem}
+}
+@media(max-width:370px){
+ #install-app i{display:none}
+ #install-app{padding:0 8px;min-height:40px}
+ .app-actions{gap:6px}
+ .brand img{width:32px;height:32px}
+ .bar{gap:6px}
+ .brand span,.brand small{font-size:.875rem}
+}
+@media(max-width:330px){.brand img{display:none}}
+@media(display-mode:standalone){#install-app{display:none}}
+@media(orientation:landscape) and (max-height:550px){
+ .bar,main{width:min(92%,calc(100% - env(safe-area-inset-left) - env(safe-area-inset-right) - 20px))}
+ nav{padding-inline:max(6px,env(safe-area-inset-left)) max(6px,env(safe-area-inset-right))}
+}
+
+.locked > :not(#install-guide),#install-app[hidden]{display:none!important}
+#install-app{justify-content:center}
+#required{line-height:1.5;font-weight:700}
+#memo{min-height:45vh;resize:vertical}
+
+#install-guide::backdrop{background:#eaf1fb}#install-guide{border-radius:22px}
+#guide-content li i{color:#1347ac;background:#eaf2ff}
+#install-guide #install-app{background:#164bb5;color:white;min-height:50px;font-size:1rem}
+#install-guide #copy-app:focus:not(:focus-visible){outline:0}
